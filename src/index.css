@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-hospital-navy: #092B4C;
+  --color-hospital-blue: #1261A0;
+  --color-hospital-teal: #159A9C;
+  --color-hospital-gold: #C9A45C;
+  --color-hospital-surface: #F4F7FA;
+  --color-hospital-body: #333333;
+  --color-hospital-emergency: #C0392B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: var(--font-sans);
+    color: #333333;
+    background-color: #ffffff;
+  }
+
+  [id] {
+    scroll-margin-top: 84px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: #092B4C;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #1261A0;
+  }
+}
+
+/* ============================================================================
+ * SAVANACARE MOTION & INTERACTION SYSTEM
+ * ============================================================================ */
+
+@keyframes savanaFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes savanaSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes savanaHeroImageEnter {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes savanaHeroKenBurns {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.035);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes savanaFloatingEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes savanaLightboxEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes savanaStickyNavEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -100%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes savanaStickyNavRestore {
+  from {
+    opacity: 0.92;
+    transform: translate3d(0, -12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.anim-header-enter {
+  animation: savanaFadeIn 400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.site-navbar {
+  position: relative;
+  width: 100%;
+  z-index: 40;
+  background-color: #ffffff;
+  box-shadow: none;
+  transition:
+    box-shadow 350ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 350ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-navbar.is-sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 40;
+  background-color: #ffffff;
+  box-shadow:
+    0 10px 26px -8px rgba(9, 43, 76, 0.14),
+    0 2px 8px -2px rgba(9, 43, 76, 0.06);
+  animation: savanaStickyNavEnter 350ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+.site-navbar.is-restoring {
+  animation: savanaStickyNavRestore 350ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-hero-heading {
+  animation: savanaSlideUp 650ms cubic-bezier(0.22, 1, 0.36, 1) 80ms both;
+}
+
+.anim-hero-copy {
+  animation: savanaSlideUp 800ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
+}
+
+.anim-hero-ctas {
+  animation: savanaSlideUp 950ms cubic-bezier(0.22, 1, 0.36, 1) 280ms both;
+}
+
+.anim-hero-image-wrap {
+  animation: savanaHeroImageEnter 1000ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both;
+}
+
+.anim-hero-kenburns {
+  animation: savanaHeroKenBurns 14s ease-in-out infinite;
+  will-change: transform;
+}
+
+.anim-floating-enter {
+  animation: savanaFloatingEnter 600ms cubic-bezier(0.22, 1, 0.36, 1) 500ms both;
+}
+
+.anim-page-enter {
+  animation: savanaSlideUp 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-lightbox-enter {
+  animation: savanaLightboxEnter 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Scroll-triggered Intersection Observer Reveal Variants */
+.reveal-base {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-duration: 700ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-fade-up {
+  transform: translateY(26px);
+}
+
+.reveal-fade-down {
+  transform: translateY(-22px);
+}
+
+.reveal-fade-left {
+  transform: translateX(28px);
+}
+
+.reveal-fade-right {
+  transform: translateX(-28px);
+}
+
+.reveal-scale-in {
+  transform: scale(0.96);
+}
+
+.reveal-base.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Reduced Motion Accessibility Compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .anim-header-enter,
+  .site-navbar.is-sticky,
+  .site-navbar.is-restoring,
+  .anim-hero-heading,
+  .anim-hero-copy,
+  .anim-hero-ctas,
+  .anim-hero-image-wrap,
+  .anim-hero-kenburns,
+  .anim-floating-enter,
+  .anim-page-enter,
+  .anim-lightbox-enter {
+    animation: none !important;
+  }
+
+  .reveal-base,
+  .reveal-fade-up,
+  .reveal-fade-down,
+  .reveal-fade-left,
+  .reveal-fade-right,
+  .reveal-scale-in {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

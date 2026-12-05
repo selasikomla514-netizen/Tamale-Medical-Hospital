@@ -1,0 +1,1146 @@
+# BUILD A MODERN, PROFESSIONAL, FULLY RESPONSIVE MEDICAL HOSPITAL WEBSITE FOR TAMALE, GHANA
+
+## 1. PROJECT OVERVIEW
+
+Design and develop a modern, professional, trustworthy and fully functional medical hospital website for a healthcare institution located in Tamale, Northern Region, Ghana.
+
+The website should communicate professionalism, quality healthcare, compassion, accessibility and trust.
+
+**Design inspiration: ACCRAMED.COM (Accra Medical Centre).**
+
+Use Accra Medical Centre strictly as a design and user-experience reference. Do not copy its logo, photographs, text, branding or proprietary assets.
+
+The goal is to create a similar premium healthcare website experience, adapted to the hospital's identity, services, location and target audience in Tamale.
+
+The website must be simple, easy to navigate, visually appealing and suitable for patients, families, healthcare professionals and corporate organisations.
+
+**IMPORTANT DEVELOPMENT REQUIREMENT:**
+
+This is a standard hospital informational and marketing website, NOT a complex hospital management system.
+
+All appointment bookings, medical enquiries, diagnostic test enquiries, corporate enquiries and other service requests must be handled directly through WhatsApp.
+
+Do not introduce unnecessary integrations, complicated workflows, additional modules or paid third-party services.
+
+---
+
+## 2. HOSPITAL INFORMATION
+
+Use the following editable information throughout the website.
+
+- Hospital Name: [INSERT HOSPITAL NAME]
+- Location: Tamale, Northern Region, Ghana
+- Phone / WhatsApp: +233 55 701 3291
+- Email: [INSERT EMAIL ADDRESS]
+- Emergency Contact: [INSERT EMERGENCY NUMBER]
+- Physical Address: [INSERT HOSPITAL ADDRESS]
+- Working Hours: 24 Hours / 7 Days (where applicable)
+- Google Maps Location: [INSERT GOOGLE MAPS LINK]
+- Facebook: [INSERT FACEBOOK LINK]
+- Instagram: [INSERT INSTAGRAM LINK]
+
+All hospital information must be easy to update.
+
+Do not invent hospital history, medical personnel, qualifications, accreditations, statistics, partnerships, equipment or services. Use clearly identified editable placeholders wherever actual information has not been provided.
+
+---
+
+## 3. DESIGN INSPIRATION AND VISUAL DIRECTION
+
+Reference website: https://accramed.com/
+
+Create a website that follows the same general visual direction and user experience:
+
+- Premium Ghanaian healthcare institution.
+- Clean, spacious and professional layouts.
+- White-dominant backgrounds.
+- Strong medical blue branding.
+- Elegant typography.
+- Professional hospital and healthcare photography.
+- Well-organised service and department cards.
+- Clear navigation and prominent contact information.
+- Professional presentation of doctors and healthcare personnel.
+- Prominent emergency contact information.
+- Trust-building sections.
+- Clear calls to action.
+
+The website must communicate trust within the first five seconds of a visitor landing on the homepage.
+
+The overall experience should feel like an established, professionally managed Ghanaian hospital.
+
+Avoid:
+- Overly flashy animations.
+- Excessive gradients.
+- Unnecessary decorative elements.
+- Cluttered layouts.
+- Oversized text.
+- Excessive pop-ups.
+- Complicated navigation.
+- Unnecessary dashboards and application-like interfaces.
+
+Use subtle hover effects, smooth transitions and elegant scroll animations.
+
+---
+
+## 4. BRAND COLOUR PALETTE
+
+Use the following consistent colour system throughout the website.
+
+| Element | Colour |
+|---|---|
+| Main Background | #FFFFFF |
+| Primary Headings | #092B4C |
+| Primary Buttons | #1261A0 |
+| Secondary Accent | #159A9C |
+| Premium Details | #C9A45C |
+| Main Body Text | #333333 |
+| Alternative Section Background | #F4F7FA |
+| Emergency / Urgent | #C0392B |
+
+Colour usage:
+
+- Deep Navy Blue for headings, navigation details and footer backgrounds.
+- Medical Blue for buttons, links and important interactive elements.
+- Teal for icons, highlights and secondary accents.
+- Gold sparingly for small premium details.
+- Red exclusively for emergency-related information.
+
+Maintain consistent contrast and readability.
+
+---
+
+## 5. TYPOGRAPHY
+
+Use modern, professional and highly readable typography.
+
+**Headings:**
+- Montserrat Bold or Poppins Bold.
+
+**Body Text:**
+- Open Sans, Inter or Roboto.
+
+Typography requirements:
+
+- Clear heading hierarchy.
+- Comfortable paragraph spacing.
+- Readable font sizes on mobile devices.
+- Consistent font weights.
+- Professional medical terminology.
+- Simple, patient-friendly language.
+
+Suggested homepage headline:
+
+"Your Health. Your Journey. Our Care."
+
+Suggested supporting statement:
+
+"Comprehensive, compassionate and professional healthcare services for individuals, families and organisations in Tamale."
+
+---
+
+# 6. WEBSITE STRUCTURE — FIVE MAIN PAGES
+
+Build the website around the following five primary navigation pages.
+
+### PAGE 1: HOME
+
+The homepage should provide a comprehensive overview of the hospital and guide visitors towards the information or services they need.
+
+**A. Top Information Bar**
+
+Include:
+
+- Hospital telephone number.
+- Email address.
+- 24/7 operating information, where applicable.
+- Emergency contact button.
+
+Make the telephone number clickable.
+
+**B. Main Navigation**
+
+Include:
+
+- Hospital logo.
+- Home.
+- About Us.
+- Departments & Services.
+- Gallery.
+- Contact Us.
+- Prominent "BOOK APPOINTMENT" button.
+
+On mobile, use a clean and functional hamburger navigation menu.
+
+**C. Hero Section**
+
+Create a premium, welcoming hero section featuring professional healthcare photography.
+
+Headline:
+
+"Your Health. Your Journey. Our Care."
+
+Supporting text:
+
+"Providing quality, compassionate and patient-centred healthcare services to individuals and families in Tamale."
+
+Include two prominent buttons:
+
+- BOOK AN APPOINTMENT
+- EXPLORE OUR SERVICES
+
+The appointment button must open WhatsApp with a pre-filled booking message.
+
+Use authentic-looking photographs of doctors, nurses, patients and modern hospital facilities. Do not use photographs that falsely represent the actual hospital as its own facilities or staff.
+
+**D. Emergency Information Bar**
+
+Display a clearly visible emergency contact section.
+
+Include:
+- 24/7 Emergency Services (if offered).
+- Ambulance Services (if offered).
+- Emergency telephone number.
+- CALL EMERGENCY button.
+
+The emergency button must initiate a direct phone call.
+
+**E. Welcome to Our Hospital**
+
+Introduce the hospital with a short professional description.
+
+Include:
+- Hospital overview.
+- Commitment to quality healthcare.
+- Patient-centred approach.
+- Professional medical team.
+- Modern healthcare facilities, where verified.
+
+Include a "LEARN MORE ABOUT US" button.
+
+**F. Featured Departments and Services**
+
+Display attractive cards for the hospital's major departments.
+
+Each card should include:
+- Relevant medical photograph or icon.
+- Department name.
+- Short description.
+- "LEARN MORE" link.
+- "ENQUIRE VIA WHATSAPP" button.
+
+**G. Why Choose Us?**
+
+Highlight genuine hospital strengths using attractive icons and short descriptions.
+
+Suggested points:
+
+- Compassionate Patient Care.
+- Experienced Healthcare Professionals.
+- Comprehensive Medical Services.
+- Modern Medical Facilities.
+- Accessible Healthcare.
+- Convenient Appointment Enquiries.
+- Patient-Focused Services.
+- Emergency Care (if available).
+
+Only display claims that the hospital can substantiate.
+
+**H. How to Access Our Services**
+
+Create a simple three-step visual section:
+
+1. Explore Our Services.
+2. Contact Us on WhatsApp.
+3. Visit the Hospital for Your Appointment.
+
+Explain that the hospital will communicate appointment availability and arrangements through WhatsApp.
+
+**I. Meet Our Medical Team**
+
+Display selected doctors and specialists with:
+- Professional photograph.
+- Name.
+- Medical specialty.
+- Qualification, where verified.
+- "ENQUIRE VIA WHATSAPP" button.
+
+**J. Health Screening and Corporate Healthcare**
+
+Introduce relevant corporate and preventive healthcare services.
+
+Include a WhatsApp enquiry button for organisations and companies.
+
+**K. Patient Testimonials**
+
+Display genuine patient testimonials supplied or approved by the hospital.
+
+Use a clean testimonial slider or grid.
+
+Do not generate fabricated patient reviews or Google ratings.
+
+**L. Frequently Asked Questions**
+
+Display a selection of frequently asked questions with expandable accordion sections.
+
+**M. Final Call to Action**
+
+Headline:
+
+"Your Health Deserves Professional Care."
+
+Supporting text:
+
+"Get in touch with our team today to enquire about our medical services or arrange an appointment."
+
+Buttons:
+- BOOK APPOINTMENT VIA WHATSAPP.
+- CALL OUR HOSPITAL.
+
+**N. Footer**
+
+Include:
+- Hospital logo and description.
+- Quick navigation.
+- Departments and services.
+- Contact details.
+- Emergency contact.
+- Working hours.
+- Social media links.
+- Copyright information.
+- Medical disclaimer.
+
+---
+
+### PAGE 2: ABOUT OUR HOSPITAL
+
+Create a professional institutional page that introduces the hospital and builds credibility.
+
+Sections:
+
+**A. About Us**
+
+Provide an introduction to the hospital, its background, location and commitment to healthcare.
+
+**B. Our History**
+
+Use editable content for:
+- Year established.
+- Founding background.
+- Development and growth.
+- Important milestones.
+
+Do not invent historical information.
+
+**C. Mission, Vision and Core Values**
+
+Provide separate, visually attractive sections.
+
+Use editable content.
+
+**D. Our Commitment to Patient Care**
+
+Highlight:
+- Patient dignity.
+- Compassion.
+- Professionalism.
+- Safety.
+- Accessibility.
+- Quality healthcare.
+
+**E. Our Facilities**
+
+Display photographs and descriptions of available facilities, such as:
+
+- Reception.
+- Outpatient Department.
+- Consultation Rooms.
+- General Wards.
+- Private Wards.
+- Maternity Unit.
+- Laboratory.
+- Diagnostic Imaging.
+- Operating Theatre.
+- Intensive Care Unit.
+- Pharmacy.
+- Emergency Unit.
+
+Only display facilities that actually exist.
+
+**F. Our Medical Team**
+
+Introduce the hospital's healthcare professionals.
+
+Include professional photographs, names, qualifications and areas of specialisation.
+
+**G. Quality and Accreditation**
+
+Provide editable sections for:
+- Relevant healthcare licences.
+- Accreditations.
+- Professional affiliations.
+- Insurance and NHIS partnerships.
+
+Only display verified information.
+
+**H. Call to Action**
+
+Include:
+- CONTACT US.
+- BOOK APPOINTMENT VIA WHATSAPP.
+
+---
+
+### PAGE 3: DEPARTMENTS & MEDICAL SERVICES
+
+This page should contain a comprehensive, clearly organised catalogue of the hospital's medical departments and services.
+
+Use modern service cards arranged in responsive grids.
+
+Each department should have:
+
+- Department name.
+- Relevant icon or photograph.
+- Short description.
+- List of available services.
+- "VIEW DETAILS" button.
+- "ENQUIRE VIA WHATSAPP" button.
+
+Organise the catalogue into the following categories.
+
+**A. GENERAL MEDICINE & PRIMARY CARE**
+
+- General Consultations.
+- Routine Medical Check-ups.
+- Preventive Healthcare.
+- Immunisation Services.
+- Lifestyle and Health Counselling.
+- Medical Fitness Assessments.
+- Outpatient Department (OPD).
+
+**B. EMERGENCY & CRITICAL CARE**
+
+- Emergency Medical Services.
+- Ambulance Services.
+- Inpatient Services.
+- Intensive Care Unit (ICU), if available.
+- High Dependency Unit (HDU), if available.
+- Observation Unit.
+
+**C. SPECIALIST & SURGICAL SERVICES**
+
+- Specialist Physician Services.
+- General Surgery.
+- Orthopaedic Surgery.
+- Urological Surgery.
+- Vascular Surgery.
+- Neurosurgery.
+- Plastic and Reconstructive Surgery.
+- Surgical Oncology.
+- Laparoscopic Surgery.
+- Day Surgery.
+
+**D. MATERNITY & CHILD HEALTH**
+
+- Maternity Services.
+- Obstetrics and Gynaecology.
+- Antenatal Care.
+- Postnatal Care.
+- Delivery Services.
+- Paediatrics.
+- Paediatric Surgery.
+- Neonatal Care.
+- Immunisation Clinic.
+- Fertility Services, if offered.
+
+**E. SPECIALIST CLINICS**
+
+- Cardiology.
+- Radiology.
+- Urology.
+- Gastroenterology.
+- Respiratory Medicine.
+- Diabetes Clinic.
+- Neurology.
+- Nephrology.
+- Haematology.
+- Rheumatology.
+- Mental Health Services.
+- Dermatology.
+- ENT.
+- Ophthalmology.
+- Dental Clinic.
+- Physiotherapy.
+- Rehabilitation Medicine.
+- Speech Therapy.
+- Dietetics and Nutrition.
+- Weight Management Services.
+
+**F. DIAGNOSTIC IMAGING**
+
+- MRI Scan.
+- CT Scan.
+- Digital X-Ray.
+- Ultrasound Scan.
+- Pregnancy Ultrasound.
+- Abdominal Ultrasound.
+- Pelvic Ultrasound.
+- Prostate Ultrasound.
+- Breast Ultrasound.
+- Thyroid Ultrasound.
+- Echocardiography.
+- ECG.
+- Digital Mammography.
+- Dental Panoramic X-Ray.
+- Doppler Scan.
+
+**G. LABORATORY SERVICES**
+
+- Full Blood Count.
+- Malaria Test.
+- Typhoid Test.
+- Blood Sugar Test.
+- HbA1c.
+- Liver Function Test.
+- Kidney Function Test.
+- Lipid Profile.
+- Hepatitis B and C Screening.
+- HIV Screening.
+- Pregnancy Test.
+- Urinalysis.
+- Stool Test.
+- Sputum Test.
+- TB Screening.
+- Hormonal Profile.
+- PSA Test.
+- Blood Grouping.
+- Genotype Testing.
+- Haematology.
+- Biochemistry.
+- Immunoassay.
+- Microbiology.
+- Pathology.
+
+**H. PHARMACY SERVICES**
+
+- Prescription Fulfilment.
+- Over-the-Counter Medicines.
+- Health Products.
+- Pharmacy Counselling.
+
+**I. HEALTH SCREENING & CORPORATE HEALTHCARE**
+
+- Basic Health Check.
+- Executive Health Check.
+- Comprehensive Health Screening.
+- Women's Wellness.
+- Men's Wellness.
+- Pre-Employment Medical Screening.
+- Corporate Wellness Programmes.
+- Occupational Health Screening.
+- School Medical Examinations.
+- Immigration Medical Examinations, if authorised.
+
+**J. PUBLIC HEALTH & WELLNESS**
+
+- Public Health Services.
+- Health Education.
+- Vaccination Programmes.
+- Community Health Outreach.
+
+IMPORTANT:
+
+The above catalogue is a reference list, not an instruction to claim that the hospital provides every listed service.
+
+Only publish services confirmed by the hospital. Unavailable services should be omitted or retained as unpublished editable placeholders.
+
+**DEPARTMENT DETAIL PRESENTATION**
+
+When visitors click a department, display a dedicated detail view or expandable information section.
+
+Include:
+
+1. Department name.
+2. Introduction.
+3. Services offered.
+4. Who the service is intended for.
+5. What patients can generally expect during a visit.
+6. Available doctors and specialists, where applicable.
+7. Operating days and hours.
+8. Consultation or service fees, only when confirmed.
+9. Related departments.
+10. BOOK APPOINTMENT VIA WHATSAPP button.
+11. CALL THE HOSPITAL button.
+
+Keep all descriptions simple, informative and patient-friendly.
+
+Do not provide medical diagnoses, treatment recommendations or personalised medical advice.
+
+---
+
+### PAGE 4: GALLERY
+
+Create an attractive, modern hospital photography gallery.
+
+Organise photographs into categories:
+
+- Hospital Exterior.
+- Reception and Waiting Area.
+- Consultation Rooms.
+- Doctors and Medical Staff.
+- Nursing Team.
+- General Wards.
+- Private Wards.
+- Maternity Unit.
+- Laboratory.
+- Diagnostic Imaging.
+- Operating Theatre.
+- Pharmacy.
+- Ambulance and Emergency Unit.
+
+Requirements:
+
+- Responsive image grid.
+- Consistent image dimensions.
+- Professional image cropping.
+- Image hover effects.
+- Click-to-expand lightbox.
+- Smooth image transitions.
+- Mobile-friendly gallery layout.
+
+Use authentic hospital photographs when supplied.
+
+Where actual photographs are unavailable, use professional healthcare stock photography as temporary placeholders. Clearly distinguish placeholder images from actual hospital facilities.
+
+Optimise all images for fast loading.
+
+---
+
+### PAGE 5: CONTACT US
+
+Create a clean and informative contact page.
+
+**A. Hospital Contact Information**
+
+Display:
+
+- Hospital name.
+- Physical address.
+- Telephone number.
+- WhatsApp number.
+- Email address.
+- Operating hours.
+- Emergency contact.
+
+**B. WhatsApp Appointment and Enquiry Section**
+
+Headline:
+
+"Need an Appointment or Have an Enquiry?"
+
+Supporting text:
+
+"Contact our team directly on WhatsApp for appointment requests, medical service enquiries and general assistance."
+
+Include a prominent WhatsApp button.
+
+**C. Appointment and Enquiry Form**
+
+Create a simple form containing:
+
+- Full Name.
+- Phone Number.
+- Department or Service of Interest.
+- Preferred Appointment Date.
+- Preferred Appointment Time.
+- Message or Enquiry.
+
+Submit button:
+
+"SEND ENQUIRY VIA WHATSAPP"
+
+When submitted, validate the required fields and open WhatsApp with all submitted information properly formatted.
+
+Do not store medical information or sensitive patient records.
+
+**D. Google Maps**
+
+Embed the hospital's actual Google Maps location.
+
+Include:
+- Interactive map.
+- Hospital location marker.
+- GET DIRECTIONS button.
+
+**E. Emergency Contact**
+
+Display a prominent emergency section with a direct call button.
+
+**F. Social Media**
+
+Include links to the hospital's verified social media accounts.
+
+---
+
+# 7. WHATSAPP INTEGRATION — THE PRIMARY BOOKING SYSTEM
+
+This is one of the most important requirements.
+
+ALL booking and enquiry functionality must operate through WhatsApp.
+
+Use the hospital's WhatsApp number:
+
++233 55 701 3291
+
+Convert it into international WhatsApp URL format without spaces or the plus sign:
+
+233557013291
+
+Use:
+
+https://wa.me/233557013291?text=
+
+All WhatsApp buttons must open WhatsApp Web or the WhatsApp mobile application, depending on the visitor's device.
+
+Use URL-encoded, dynamically generated messages.
+
+**A. GENERAL APPOINTMENT BOOKING**
+
+When a visitor clicks "BOOK APPOINTMENT", collect the following information using a simple booking form:
+
+- Full Name.
+- Phone Number.
+- Department.
+- Preferred Date.
+- Preferred Time.
+- Optional Message.
+
+After submission, open WhatsApp with a message similar to:
+
+"Hello, I would like to request a hospital appointment.
+
+Full Name: [Name]
+Phone Number: [Phone]
+Department: [Department]
+Preferred Date: [Date]
+Preferred Time: [Time]
+Additional Information: [Message]
+
+Kindly confirm appointment availability and provide further instructions.
+
+Thank you."
+
+**B. DEPARTMENT-SPECIFIC ENQUIRY**
+
+Every department must have its own WhatsApp enquiry button.
+
+The message should automatically include the selected department.
+
+Example:
+
+"Hello, I would like to enquire about your Cardiology Services.
+
+Please provide information about availability, consultation arrangements and applicable fees.
+
+Thank you."
+
+**C. DIAGNOSTIC AND LABORATORY ENQUIRIES**
+
+Allow visitors to select a test or diagnostic service and send an enquiry through WhatsApp.
+
+Example:
+
+"Hello, I would like to enquire about the following laboratory test:
+
+Test: [Selected Test]
+Preferred Date: [Date]
+Patient Name: [Name]
+
+Kindly provide information about availability, pricing and preparation requirements.
+
+Thank you."
+
+**D. CORPORATE HEALTHCARE ENQUIRIES**
+
+Allow companies and organisations to enquire about corporate healthcare services.
+
+Collect:
+
+- Company Name.
+- Contact Person.
+- Phone Number.
+- Number of Employees.
+- Service Required.
+- Preferred Date.
+- Additional Information.
+
+Open WhatsApp with all the submitted information.
+
+**E. HOME VISIT ENQUIRIES**
+
+Where home healthcare services are actually available, provide a simple enquiry form containing:
+
+- Full Name.
+- Phone Number.
+- Location.
+- Requested Service.
+- Preferred Date.
+- Additional Information.
+
+Submit through WhatsApp.
+
+**F. EMERGENCY CONTACT**
+
+Provide two separate actions:
+
+- CALL EMERGENCY: Direct telephone call.
+- WHATSAPP ENQUIRY: Opens WhatsApp.
+
+Clearly state that WhatsApp is not an emergency response channel and that urgent emergencies should be reported by telephone or through the appropriate emergency service.
+
+**WHATSAPP IMPLEMENTATION REQUIREMENTS**
+
+- Use one central WhatsApp number.
+- Generate messages dynamically.
+- Properly encode all message content.
+- Ensure all WhatsApp buttons work.
+- Use the correct department or service name automatically.
+- Make the experience mobile-friendly.
+- Open WhatsApp in a new tab on desktop where appropriate.
+- Display a floating WhatsApp button throughout the website.
+- Do not create a separate online booking management system.
+
+IMPORTANT: Opening WhatsApp does not automatically send a message. The visitor must review and press Send in WhatsApp.
+
+---
+
+# 8. DEPARTMENT SEARCH AND FILTERING
+
+Make the Departments & Services page easy to navigate.
+
+Include:
+
+- Search bar.
+- Search by department name.
+- Search by medical service.
+- Category filter buttons.
+- Responsive department cards.
+
+Suggested categories:
+
+- All Services.
+- General Medicine.
+- Emergency.
+- Surgery.
+- Maternity.
+- Paediatrics.
+- Specialist Clinics.
+- Diagnostics.
+- Laboratory.
+- Pharmacy.
+- Corporate Healthcare.
+
+Search and filters must work correctly without reloading the page.
+
+Only display departments and services that have been enabled for publication.
+
+---
+
+# 9. DOCTORS AND MEDICAL PROFESSIONALS
+
+Include a professional medical team section on the homepage and About page.
+
+Each profile should display:
+
+- Professional photograph.
+- Full Name.
+- Professional Title.
+- Specialty.
+- Qualifications.
+- Short Biography.
+- Availability, where confirmed.
+
+Include a WhatsApp enquiry button for each doctor.
+
+The button should automatically identify the selected doctor in the pre-filled WhatsApp message.
+
+Do not invent doctors, qualifications, professional registrations or medical experience.
+
+Use editable placeholders until actual hospital information is provided.
+
+---
+
+# 10. INSURANCE AND NHIS INFORMATION
+
+Include a dedicated section on the Contact or About page.
+
+Display:
+
+- NHIS acceptance status.
+- Accepted private health insurance providers.
+- Corporate healthcare partnerships.
+- Insurance enquiry contact.
+
+Use editable placeholders for insurance companies.
+
+Include the note:
+
+"Please contact the hospital or your insurance provider to confirm coverage and eligibility before your visit."
+
+Do not claim that the hospital accepts NHIS or a particular insurance provider without confirmation.
+
+---
+
+# 11. FREQUENTLY ASKED QUESTIONS
+
+Create an elegant accordion-based FAQ section.
+
+Include questions such as:
+
+1. How can I book an appointment?
+2. Do I need an appointment before visiting?
+3. Does the hospital offer 24-hour emergency services?
+4. Does the hospital provide ambulance services?
+5. What medical departments are available?
+6. Does the hospital accept NHIS?
+7. Which private insurance providers are accepted?
+8. How can I enquire about laboratory tests?
+9. How can I obtain information about consultation fees?
+10. What should I bring when visiting the hospital?
+11. Where is the hospital located?
+12. How can I contact the hospital?
+
+Provide clear, concise answers using verified hospital information.
+
+---
+
+# 12. FLOATING WHATSAPP AND EMERGENCY BUTTONS
+
+Throughout the website, include:
+
+**Floating WhatsApp Button**
+
+- Fixed to the bottom-right corner.
+- Recognisable WhatsApp icon.
+- Opens direct WhatsApp conversation.
+- Works on mobile and desktop.
+- Does not obstruct website content.
+
+**Emergency Call Button**
+
+- Prominent red styling.
+- Clearly labelled.
+- Direct telephone link.
+- Available in the header and emergency section.
+
+On smaller screens, ensure both controls remain accessible without overlapping.
+
+---
+
+# 13. CONTENT MANAGEMENT AND EDITABILITY
+
+The website must be easy to maintain.
+
+If the selected platform supports a simple built-in content management system, configure it to allow the hospital owner or authorised administrator to:
+
+- Edit hospital information.
+- Update contact details.
+- Add or edit departments.
+- Update service descriptions.
+- Add or remove doctors.
+- Upload and replace photographs.
+- Edit working hours.
+- Update consultation fees.
+- Edit FAQs.
+- Update social media links.
+- Update testimonials.
+
+Do not build an elaborate hospital administration dashboard.
+
+Do not build patient accounts, medical record management, online payment processing or automated appointment tracking.
+
+If the platform does not support a built-in CMS, use a straightforward editable content structure and provide clear instructions for future updates.
+
+---
+
+# 14. RESPONSIVE DESIGN AND USER EXPERIENCE
+
+The website must be fully responsive across:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android smartphones.
+- iPhones.
+
+Mobile experience is particularly important.
+
+Requirements:
+
+- Mobile-first layout.
+- Responsive navigation.
+- Readable typography.
+- Properly sized buttons.
+- Touch-friendly interactions.
+- Optimised image sizes.
+- No horizontal scrolling.
+- Proper spacing.
+- Fast-loading pages.
+- Consistent layouts.
+- Accessible colour contrast.
+
+Use subtle animations:
+
+- Fade-in effects.
+- Gentle slide-up transitions.
+- Card hover effects.
+- Smooth scrolling.
+- Button hover transitions.
+- Section reveal animations when approximately 20% of a section enters the viewport.
+
+Animations should be lightweight and must not interfere with performance or accessibility.
+
+---
+
+# 15. SEO AND PERFORMANCE
+
+Implement essential search engine optimisation.
+
+Include:
+
+- SEO-friendly page titles.
+- Meta descriptions.
+- Proper heading hierarchy.
+- Descriptive image alt text.
+- Clean URLs.
+- Internal links.
+- Local SEO targeting Tamale, Ghana.
+- Appropriate healthcare-related keywords.
+- Open Graph metadata.
+- XML sitemap.
+- Robots.txt.
+- Canonical URLs where appropriate.
+- LocalBusiness or appropriate MedicalOrganization structured data using verified information.
+
+Optimise for search terms such as:
+
+- Hospital in Tamale.
+- Medical Hospital in Tamale.
+- Healthcare Services in Tamale.
+- Doctors in Tamale.
+- Medical Laboratory in Tamale.
+- Specialist Healthcare in Tamale.
+
+Performance requirements:
+
+- Compressed images.
+- Lazy loading.
+- Optimised fonts.
+- Minimal unnecessary JavaScript.
+- Fast page rendering.
+- Responsive image delivery.
+- SSL-enabled hosting.
+
+---
+
+# 16. MEDICAL DISCLAIMER AND PATIENT PRIVACY
+
+Display a clear disclaimer in the footer:
+
+"The information provided on this website is for general informational purposes only and does not replace professional medical advice, diagnosis or treatment. Please consult a qualified healthcare professional for medical assistance. In an emergency, contact the hospital directly or seek immediate emergency care."
+
+Also ensure that:
+
+- No automated medical diagnosis is offered.
+- No medical results are collected or displayed.
+- No sensitive patient information is stored through website forms.
+- Visitors are informed that their WhatsApp messages are handled through WhatsApp.
+- Forms collect only the minimum information necessary for an enquiry.
+
+---
+
+# 17. FINAL TECHNICAL REQUIREMENTS
+
+Build the complete website with the following five primary pages:
+
+1. Home.
+2. About Our Hospital.
+3. Departments & Services.
+4. Gallery.
+5. Contact Us.
+
+Department detail views, appointment enquiry forms, doctor profiles, FAQs and other supporting sections should be incorporated within these pages.
+
+The website must include:
+
+- Modern professional healthcare design.
+- Fully responsive layouts.
+- Functional navigation.
+- Working department search and filters.
+- Functional WhatsApp appointment enquiries.
+- Functional WhatsApp service enquiries.
+- Functional WhatsApp corporate enquiries.
+- Functional WhatsApp home visit enquiries, where applicable.
+- Direct telephone calling.
+- Google Maps integration.
+- Functional gallery and image lightbox.
+- Expandable FAQ sections.
+- Floating WhatsApp button.
+- Emergency contact button.
+- Essential SEO.
+- SSL-ready implementation.
+- Fast loading and image optimisation.
+- Editable hospital content.
+
+**DO NOT IMPLEMENT:**
+
+- Online payment gateways.
+- Mobile Money payment integrations.
+- Credit/debit card payment processing.
+- Automated appointment confirmation systems.
+- Appointment scheduling databases.
+- Patient login or registration.
+- Patient portals.
+- Medical records management.
+- Online laboratory results.
+- Automated appointment status tracking.
+- Complicated hospital administration dashboards.
+- Third-party booking platforms.
+- Unnecessary premium plugins.
+- Unrequested paid integrations.
+- Unnecessary website add-ons.
+
+The website should remain simple, affordable to maintain and easy for hospital staff and visitors to use.
+
+---
+
+# 18. FINAL DESIGN AND DELIVERY INSTRUCTIONS
+
+Deliver a complete, polished and functional hospital website.
+
+Before considering the project complete, verify the following:
+
+1. All five main navigation pages work.
+2. All navigation links lead to the correct sections or pages.
+3. All department cards display the correct information.
+4. Department search and category filters work.
+5. All appointment buttons open WhatsApp with the correct pre-filled message.
+6. All service enquiry buttons open WhatsApp with the relevant service details.
+7. All telephone buttons initiate direct calls.
+8. The floating WhatsApp button works throughout the website.
+9. Google Maps displays the correct hospital location.
+10. Gallery images open correctly.
+11. FAQ accordion sections expand and collapse correctly.
+12. Forms validate required fields and correctly prepare WhatsApp messages.
+13. The website works correctly on mobile, tablet and desktop.
+14. There are no broken links, non-functional buttons or unfinished sections.
+15. All placeholder content is clearly identifiable and easy to replace.
+
+**FINAL OUTPUT:**
+
+Build and display the complete working website with a live preview.
+
+Prioritise simplicity, professional presentation, patient trust, mobile responsiveness and seamless WhatsApp communication.
+
+The finished website should look and feel like a premium Ghanaian medical hospital website inspired by Accra Medical Centre, while maintaining its own unique identity.
+
+**CORE PRINCIPLE: A BEAUTIFUL, PROFESSIONAL AND EASY-TO-USE HOSPITAL WEBSITE WHERE PATIENTS CAN QUICKLY FIND INFORMATION, EXPLORE MEDICAL SERVICES AND CONTACT THE HOSPITAL DIRECTLY THROUGH WHATSAPP.**

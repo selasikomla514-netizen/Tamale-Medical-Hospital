@@ -1,0 +1,8 @@
+{
+  "name": "Tamale Medical Hospital Website",
+  "description": "Modern, responsive hospital website for Tamale, Northern Region, Ghana featuring department search, WhatsApp appointment and service enquiries, medical team profiles, gallery, and emergency contact access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
