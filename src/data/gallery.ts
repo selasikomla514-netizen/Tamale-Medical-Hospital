@@ -47,7 +47,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Exterior',
     caption:
       'Welcoming outpatient entrance and landscaped arrival forecourt along the Nyohini–Hospital Road Corridor in Tamale.',
-    image: '/src/assets/images/gal_campus_exterior_1795509796428.jpg',
+    image: '/images/gal_campus_exterior_1795509796428.jpg',
     published: true,
   },
   {
@@ -56,7 +56,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Reception',
     caption:
       'Bright, organised reception desk where patients check in for scheduled WhatsApp appointments and outpatient visits.',
-    image: '/src/assets/images/gal_main_reception_1795509795168.jpg',
+    image: '/images/gal_main_reception_1795509795168.jpg',
     published: true,
   },
   {
@@ -65,7 +65,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Consultation Rooms',
     caption:
       'Private, sunlit consultation room designed for calm and confidential doctor-patient discussions.',
-    image: '/src/assets/images/gal_consultation_room_1795509727399.jpg',
+    image: '/images/gal_consultation_room_1795509727399.jpg',
     published: true,
   },
   {
@@ -74,7 +74,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'General Wards',
     caption:
       'Clean, continuously monitored inpatient recovery and acute observation beds.',
-    image: '/src/assets/images/gal_general_ward_1795509795388.jpg',
+    image: '/images/gal_general_ward_1795509795388.jpg',
     published: true,
   },
   {
@@ -83,7 +83,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Private Wards',
     caption:
       'Quiet, comfortable private care space prioritising patient dignity, rest, and family support.',
-    image: '/src/assets/images/regenerated_image_1795540812785.webp',
+    image: '/images/regenerated_image_1795540812785.webp',
     published: true,
   },
   {
@@ -92,7 +92,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Maternity',
     caption:
       'Dedicated antenatal, postnatal, and paediatric care suite supporting mothers and infants in Tamale.',
-    image: '/src/assets/images/regenerated_image_1795540818243.webp',
+    image: '/images/regenerated_image_1795540818243.webp',
     published: true,
   },
   {
@@ -101,7 +101,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Laboratory',
     caption:
       'Controlled diagnostic laboratory supporting haematology, malaria, biochemistry, and routine screening tests.',
-    image: '/src/assets/images/regenerated_image_1795540813217.webp',
+    image: '/images/regenerated_image_1795540813217.webp',
     published: true,
   },
   {
@@ -110,7 +110,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Diagnostic Imaging',
     caption:
       'Modern ultrasound, ECG, and digital diagnostic suite supporting timely clinical evaluations.',
-    image: '/src/assets/images/gal_ultrasound_suite_1795509729124.jpg',
+    image: '/images/gal_ultrasound_suite_1795509729124.jpg',
     published: true,
   },
   {
@@ -119,7 +119,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Pharmacy',
     caption:
       'In-house hospital pharmacy providing verified prescription fulfilment and medication counselling.',
-    image: '/src/assets/images/gal_pharmacy_dispensary_1795509796286.jpg',
+    image: '/images/gal_pharmacy_dispensary_1795509796286.jpg',
     published: true,
   },
   {
@@ -128,7 +128,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Medical Personnel',
     caption:
       'Experienced physicians, midwives, and nursing staff committed to patient-centred care.',
-    image: '/src/assets/images/gal_medical_team_1795509848824.jpg',
+    image: '/images/gal_medical_team_1795509848824.jpg',
     published: true,
   },
   {
@@ -137,7 +137,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Emergency Facilities',
     caption:
       'Prepared acute care bay and surgical support unit for urgent clinical triage and stabilisation.',
-    image: '/src/assets/images/gal_emergency_unit_1795509729709.jpg',
+    image: '/images/gal_emergency_unit_1795509729709.jpg',
     published: true,
   },
 ];

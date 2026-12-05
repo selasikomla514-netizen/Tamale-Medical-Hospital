@@ -24,7 +24,7 @@ export const DOCTORS: DoctorProfile[] = [
     shortBio:
       'Leads SavanaCare’s primary care consultations, adult preventive check-ups, hypertension and diabetes follow-up, and coordinated family medicine in Tamale.',
     availability: 'Monday – Friday · 8:00 AM – 4:00 PM',
-    image: '/src/assets/images/doctor_specialist_portrait_1794559460851.jpg',
+    image: '/images/doctor_specialist_portrait_1794559460851.jpg',
     published: true,
   },
   {
@@ -36,7 +36,7 @@ export const DOCTORS: DoctorProfile[] = [
     shortBio:
       'Oversees antenatal clinics, safe maternal care planning, postnatal reviews, and comprehensive women’s reproductive wellness consultations.',
     availability: 'Tuesday, Thursday & Saturday · 8:30 AM – 3:00 PM',
-    image: '/src/assets/images/female_doctor_portrait_1794559462689.jpg',
+    image: '/images/female_doctor_portrait_1794559462689.jpg',
     published: true,
   },
   {
@@ -48,7 +48,7 @@ export const DOCTORS: DoctorProfile[] = [
     shortBio:
       'Dedicated to newborn assessments, childhood immunisation guidance, growth monitoring, and acute paediatric care for families across Northern Ghana.',
     availability: 'Monday, Wednesday & Friday · 8:00 AM – 3:30 PM',
-    image: '/src/assets/images/male_paediatrician_portrait_1795509671983.jpg',
+    image: '/images/male_paediatrician_portrait_1795509671983.jpg',
     published: true,
   },
   {
@@ -60,7 +60,7 @@ export const DOCTORS: DoctorProfile[] = [
     shortBio:
       'Focuses on chronic disease management, cardiovascular risk screening, diagnostic test interpretation, and corporate executive health assessments.',
     availability: 'Monday – Thursday · By Appointment',
-    image: '/src/assets/images/female_physician_portrait_1795509672417.jpg',
+    image: '/images/female_physician_portrait_1795509672417.jpg',
     published: true,
   },
 ];

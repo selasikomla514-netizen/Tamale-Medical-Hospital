@@ -60,7 +60,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenBooking 
           <RevealSection variant="fade-left" className="lg:col-span-6">
             <div className="aspect-[16/10] lg:h-full rounded-lg overflow-hidden border border-slate-200 bg-[#F4F7FA] shadow-xs">
               <SiteImage
-                src="/src/assets/images/about_hospital_team_1795509669741.jpg"
+                src="/images/about_hospital_team_1795509669741.jpg"
                 alt="SavanaCare Medical Centre clinical and nursing team in Tamale"
                 className="w-full h-full object-cover transition-transform duration-500 hover:scale-[1.03]"
               />

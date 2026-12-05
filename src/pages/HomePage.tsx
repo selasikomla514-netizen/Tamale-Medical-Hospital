@@ -103,7 +103,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="lg:col-span-6 flex flex-col anim-hero-image-wrap">
               <div className="relative rounded-lg overflow-hidden border border-slate-200 bg-[#F4F7FA] min-h-[290px] lg:h-full shadow-sm">
                 <SiteImage
-                  src="/src/assets/images/hero_hospital_care_1794559460495.jpg"
+                  src="/images/hero_hospital_care_1794559460495.jpg"
                   alt="Physician consulting warmly with a patient at SavanaCare Medical Centre in Tamale"
                   eager
                   className="w-full h-full object-cover anim-hero-kenburns"
@@ -148,7 +148,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <RevealSection variant="fade-right" className="lg:col-span-5 flex flex-col">
               <div className="rounded-lg overflow-hidden border border-slate-200 bg-[#F4F7FA] h-full min-h-[260px] shadow-xs">
                 <SiteImage
-                  src="/src/assets/images/hospital_exterior_building_1794559459720.jpg"
+                  src="/images/hospital_exterior_building_1794559459720.jpg"
                   alt="SavanaCare Medical Centre campus exterior in Tamale, Ghana"
                   className="w-full h-full object-cover transition-transform duration-500 hover:scale-[1.03]"
                 />
@@ -491,7 +491,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <RevealSection variant="fade-left" className="lg:col-span-6">
               <div className="aspect-[4/3] lg:h-full rounded-lg overflow-hidden border border-slate-200 bg-white shadow-xs">
                 <SiteImage
-                  src="/src/assets/images/regenerated_image_1795539845591.webp"
+                  src="/images/regenerated_image_1795539845591.webp"
                   alt="SavanaCare clinical laboratory scientist conducting diagnostic sample testing"
                   className="w-full h-full object-cover transition-transform duration-500 hover:scale-[1.03]"
                 />
@@ -577,7 +577,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div className="lg:col-span-5">
                 <div className="aspect-[4/3] lg:h-full rounded overflow-hidden border border-slate-200 bg-white">
                   <SiteImage
-                    src="/src/assets/images/corporate_health_screening_1795509669018.jpg"
+                    src="/images/corporate_health_screening_1795509669018.jpg"
                     alt="SavanaCare Medical Centre corporate health screening session"
                     className="w-full h-full object-cover"
                   />

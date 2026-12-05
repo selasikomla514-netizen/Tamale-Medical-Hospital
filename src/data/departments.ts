@@ -98,7 +98,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Confirm current OPD consultation fee via WhatsApp',
     relatedDepartmentIds: ['laboratory-services', 'pharmacy-services', 'specialist-clinics'],
     doctorIds: ['doc-general-medicine'],
-    image: '/src/assets/images/regenerated_image_1795539263290.webp',
+    image: '/images/regenerated_image_1795539263290.webp',
     iconKey: 'stethoscope',
   },
   {
@@ -128,7 +128,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Emergency triage & observation fees confirmed at hospital reception',
     relatedDepartmentIds: ['general-medicine', 'diagnostic-imaging', 'surgical-services'],
     doctorIds: ['doc-general-medicine'],
-    image: '/src/assets/images/dept_emergency_ambulance_1795509849690.jpg',
+    image: '/images/dept_emergency_ambulance_1795509849690.jpg',
     iconKey: 'siren',
   },
   {
@@ -162,7 +162,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Confirm specialist surgical consultation fee via WhatsApp',
     relatedDepartmentIds: ['diagnostic-imaging', 'laboratory-services', 'emergency-critical-care'],
     doctorIds: ['doc-diagnostics-internal'],
-    image: '/src/assets/images/surgical_emergency_suite_1794559460478.jpg',
+    image: '/images/surgical_emergency_suite_1794559460478.jpg',
     iconKey: 'scalpel',
   },
   {
@@ -196,7 +196,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Confirm antenatal, maternity, or paediatric fees via WhatsApp',
     relatedDepartmentIds: ['diagnostic-imaging', 'laboratory-services', 'pharmacy-services'],
     doctorIds: ['doc-maternity-obgyn', 'doc-paediatrics'],
-    image: '/src/assets/images/maternity_pediatrics_care_1794559459761.jpg',
+    image: '/images/maternity_pediatrics_care_1794559459761.jpg',
     iconKey: 'baby',
   },
   {
@@ -236,7 +236,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Confirm specialist clinic fees via WhatsApp',
     relatedDepartmentIds: ['general-medicine', 'diagnostic-imaging', 'laboratory-services'],
     doctorIds: ['doc-diagnostics-internal'],
-    image: '/src/assets/images/dept_specialist_clinics_1795509728699.jpg',
+    image: '/images/dept_specialist_clinics_1795509728699.jpg',
     iconKey: 'heartPulse',
   },
   {
@@ -275,7 +275,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Enquire via WhatsApp for scan pricing & preparation',
     relatedDepartmentIds: ['laboratory-services', 'maternity-child-health', 'specialist-clinics'],
     doctorIds: ['doc-diagnostics-internal'],
-    image: '/src/assets/images/dept_diagnostic_imaging_1795509728552.jpg',
+    image: '/images/dept_diagnostic_imaging_1795509728552.jpg',
     iconKey: 'scan',
   },
   {
@@ -318,7 +318,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Enquire via WhatsApp for individual test pricing',
     relatedDepartmentIds: ['diagnostic-imaging', 'general-medicine', 'corporate-healthcare'],
     doctorIds: ['doc-general-medicine'],
-    image: '/src/assets/images/dept_clinical_laboratory_1795509729265.jpg',
+    image: '/images/dept_clinical_laboratory_1795509729265.jpg',
     iconKey: 'microscope',
   },
   {
@@ -346,7 +346,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Medication pricing confirmed upon prescription review',
     relatedDepartmentIds: ['general-medicine', 'maternity-child-health', 'specialist-clinics'],
     doctorIds: ['doc-general-medicine'],
-    image: '/src/assets/images/pharmacy_reception_area_1794559461781.jpg',
+    image: '/images/pharmacy_reception_area_1794559461781.jpg',
     iconKey: 'pill',
   },
   {
@@ -380,7 +380,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Request corporate screening package fee sheet via WhatsApp',
     relatedDepartmentIds: ['laboratory-services', 'diagnostic-imaging', 'general-medicine'],
     doctorIds: ['doc-diagnostics-internal'],
-    image: '/src/assets/images/dept_corporate_screening_1795509728550.jpg',
+    image: '/images/dept_corporate_screening_1795509728550.jpg',
     iconKey: 'briefcase',
   },
   {
@@ -408,7 +408,7 @@ export const DEPARTMENTS: Department[] = [
     consultationFee: 'Confirm programme & vaccination details via WhatsApp',
     relatedDepartmentIds: ['general-medicine', 'maternity-child-health', 'corporate-healthcare'],
     doctorIds: ['doc-paediatrics'],
-    image: '/src/assets/images/dept_public_health_1795509794819.jpg',
+    image: '/images/dept_public_health_1795509794819.jpg',
     iconKey: 'users',
   },
 ];
